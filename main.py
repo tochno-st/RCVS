@@ -1,5 +1,8 @@
+from convert_data import main as convert_main
+
+
 def main():
-    print("Hello from rcvs!")
+    convert_main()
 
 
 if __name__ == "__main__":
